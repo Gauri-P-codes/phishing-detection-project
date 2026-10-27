@@ -1,0 +1,5 @@
+algorithm,score,n_features,evals_so_far,sec,selected
+HillClimbing,0.9629,4,356,17.4,"host_len, path_len, n_digits, is_https"
+SimulatedAnnealing,0.9612,3,476,5.0,"url_len, path_depth, is_https"
+BeamSearch(w=3),0.9614,4,1058,20.8,"url_len, path_len, path_depth, is_https"
+TabuSearch,0.9629,4,1493,18.0,"host_len, path_len, n_digits, is_https"

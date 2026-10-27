@@ -1,0 +1,25 @@
+{
+  "best_model": "MLP(Adam)",
+  "test_metrics": {
+    "model": "MLP(Adam)",
+    "cv_acc": 0.98425,
+    "cv_f1": 0.9843869312330943,
+    "cv_recall": 0.9813204472674911,
+    "accuracy": 0.9876502002670227,
+    "precision": 0.9928729654242512,
+    "recall(sensitivity)": 0.9823708785972937,
+    "specificity": 0.9929375835083031,
+    "f1": 0.9875940029697754,
+    "roc_auc": 0.9966632329336576,
+    "MSE": 0.010373228792293077,
+    "RMSE": 0.10184904904952759,
+    "TP": 10309,
+    "FP": 74,
+    "TN": 10404,
+    "FN": 185
+  },
+  "pca_components_95": 16,
+  "kmeans_purity": 0.7087,
+  "dbscan_outlier_fraction": 0.03255,
+  "n_samples": 104857
+}

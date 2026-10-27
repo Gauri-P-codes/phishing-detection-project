@@ -1,0 +1,8 @@
+if,then,support,confidence,lift
+"host_entropy=HIGH, path_depth=HIGH",PHISHING,0.221,0.985,1.96
+"n_subdomains=HIGH, path_depth=HIGH",PHISHING,0.225,0.978,1.95
+"path_depth=HIGH, url_len=HIGH",PHISHING,0.279,0.95,1.89
+path_depth=HIGH,PHISHING,0.302,0.93,1.85
+"is_https, path_depth=HIGH",PHISHING,0.221,0.928,1.85
+"n_subdomains=HIGH, url_len=HIGH",PHISHING,0.247,0.904,1.8
+"host_entropy=HIGH, n_subdomains=HIGH",PHISHING,0.229,0.888,1.77
