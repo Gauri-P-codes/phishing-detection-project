@@ -6,5 +6,4 @@ models/*.joblib
 models/hybrid/
 data/
 mlflow.db
-reports/
 
