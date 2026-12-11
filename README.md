@@ -60,7 +60,7 @@ git checkout -b feature/real-dataset      # one branch per experiment
 git push -u origin main                   # then open a Pull Request on GitHub
 ```
 
-## Limitations (mention in viva)
+## Limitations 
 
 Lexical features miss content-based attacks and can be evaded; attackers adapt (concept drift) so models need retraining;
 public datasets can have domain/time bias; false negatives are costlier than false positives, so prioritise **recall**.
