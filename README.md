@@ -38,11 +38,8 @@ Real data: put a CSV with columns `url,label` (1=phishing, 0=legit) at `data/url
 | Search Space Management   | Hill-climbing's local-maximum problem vs **Beam, Tabu, Simulated Annealing** (`feature_search.py`)            |
 | Data Structure Management | **Trie** for O(L) keyword/brand lookup (`trie.py`); NumPy matrices/vectors; hash-map caching of search states |
 | Model Deployment          | **Streamlit** app (`app.py`) - Gradio/FastAPI are drop-in alternatives                                        |
-| Experiment Tracking       | **MLflow** logging of every model's params/metrics (`log_mlflow` in `train.py`)                               |
 | Version Control           | Git/GitHub - suggested workflow below                                                                         |
-| MLOps                     | `Dockerfile` (containerised app); add **DVC** for dataset versioning (`dvc add data/urls.csv`)                |
-| AutoML                    | Optional extension: run `auto-sklearn`/`AutoGluon` on `features` and compare with your best model             |
-| Computer Vision           | Optional extension: screenshot-based phishing detection with OpenCV / YOLO (logo spoofing)                    |
+
 
 ## Lab assignment coverage
 
@@ -62,11 +59,6 @@ git init && git add . && git commit -m "Initial phishing detection pipeline"
 git checkout -b feature/real-dataset      # one branch per experiment
 git push -u origin main                   # then open a Pull Request on GitHub
 ```
-
-## Mini-project report outline
-
-1. Problem domain & motivation 2. Literature + dataset survey 3. Preprocessing & feature engineering
-2. Model study & experiments 5. Results (tables/plots from `reports/`) 6. Deployment & MLOps 7. Limitations & future work
 
 ## Limitations (mention in viva)
 
